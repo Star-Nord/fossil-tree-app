@@ -3,7 +3,9 @@ const fs = require("fs");
 
 async function main() {
 
-    const url = "https://paleobiodb.org/data1.2/taxa/list.json?name=Tyrannosauridae&rel=all_children&show=parent,app&taxon_status=accepted";
+    const root = "Tyrannosauroidea";
+
+    const url = `https://paleobiodb.org/data1.2/taxa/list.json?name=${root}&rel=all_children&show=parent,app&taxon_status=accepted`;
 
     const response = await fetch(url);
     const data = await response.json();
@@ -38,11 +40,11 @@ async function main() {
     };
 
     const taxa = data.records
-    .filter(taxon => !taxon.flg?.includes("IF"))
+    .filter(taxon => !taxon.flg?.includes("IF")) // gets rid of Ichnotaxa
     .map(taxon => ({
-        id: taxon.oid.replace("txn:", ""),
+        id: taxon.oid.replace("txn:", ""), // makes the id the id number for the taxon in pbdb
         name: taxon.nam,
-        parent: taxon.par ? taxon.par.replace("txn:", "") : null,
+        parent: taxon.nam === root ? null: (taxon.par ? taxon.par.replace("txn:", "") : null), //same as id, but makes the root's parent as null even if it has a parent
         rank: ranks[taxon.rnk] || "unknown",
         ageMya: taxon.fea ?? null,
         wikiUrl: taxon.nam

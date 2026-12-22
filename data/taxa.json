@@ -1,11 +1,379 @@
 [
     {
+        "id": "58837",
+        "name": "Tyrannosauroidea",
+        "parent": null,
+        "rank": "superfamily",
+        "ageMya": 174.7,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosauroidea"
+    },
+    {
+        "id": "264065",
+        "name": "Juratyrant",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 145.06,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Juratyrant"
+    },
+    {
+        "id": "138441",
+        "name": "Juratyrant langhami",
+        "parent": "264065",
+        "rank": "species",
+        "ageMya": 145.06,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Juratyrant_langhami"
+    },
+    {
+        "id": "185194",
+        "name": "Proceratosauridae",
+        "parent": "58837",
+        "rank": "family",
+        "ageMya": 168.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Proceratosauridae"
+    },
+    {
+        "id": "38602",
+        "name": "Proceratosaurus",
+        "parent": "185194",
+        "rank": "genus",
+        "ageMya": 168.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Proceratosaurus"
+    },
+    {
+        "id": "63720",
+        "name": "Proceratosaurus bradleyi",
+        "parent": "38602",
+        "rank": "species",
+        "ageMya": 168.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Proceratosaurus_bradleyi"
+    },
+    {
+        "id": "198891",
+        "name": "Sinotyrannus",
+        "parent": "185194",
+        "rank": "genus",
+        "ageMya": 121.4,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sinotyrannus"
+    },
+    {
+        "id": "198892",
+        "name": "Sinotyrannus kazuoensis",
+        "parent": "198891",
+        "rank": "species",
+        "ageMya": 121.4,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sinotyrannus_kazuoensis"
+    },
+    {
+        "id": "71190",
+        "name": "Guanlong",
+        "parent": "185194",
+        "rank": "genus",
+        "ageMya": 161.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Guanlong"
+    },
+    {
+        "id": "71191",
+        "name": "Guanlong wucaii",
+        "parent": "71190",
+        "rank": "species",
+        "ageMya": 161.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Guanlong_wucaii"
+    },
+    {
+        "id": "185192",
+        "name": "Kileskus",
+        "parent": "185194",
+        "rank": "genus",
+        "ageMya": 168.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kileskus"
+    },
+    {
+        "id": "185193",
+        "name": "Kileskus aristotocus",
+        "parent": "185192",
+        "rank": "species",
+        "ageMya": 168.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kileskus_aristotocus"
+    },
+    {
+        "id": "230946",
+        "name": "Yutyrannus",
+        "parent": "185194",
+        "rank": "genus",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Yutyrannus"
+    },
+    {
+        "id": "230947",
+        "name": "Yutyrannus huali",
+        "parent": "230946",
+        "rank": "species",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Yutyrannus_huali"
+    },
+    {
+        "id": "66528",
+        "name": "Calamosaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Calamosaurus"
+    },
+    {
+        "id": "67029",
+        "name": "Calamosaurus foxi",
+        "parent": "66528",
+        "rank": "species",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Calamosaurus_foxi"
+    },
+    {
+        "id": "154174",
+        "name": "Raptorex",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Raptorex"
+    },
+    {
+        "id": "154175",
+        "name": "Raptorex kriegsteini",
+        "parent": "154174",
+        "rank": "species",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Raptorex_kriegsteini"
+    },
+    {
+        "id": "519521",
+        "name": "Eutyrannosauria",
+        "parent": "58837",
+        "rank": "informal",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Eutyrannosauria"
+    },
+    {
+        "id": "519520",
+        "name": "Nanotyrannidae",
+        "parent": "519521",
+        "rank": "family",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanotyrannidae"
+    },
+    {
+        "id": "53212",
+        "name": "Nanotyrannus",
+        "parent": "519520",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanotyrannus"
+    },
+    {
+        "id": "519522",
+        "name": "Nanotyrannus lethaeus",
+        "parent": "53212",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanotyrannus_lethaeus"
+    },
+    {
+        "id": "57256",
+        "name": "Nanotyrannus lancensis",
+        "parent": "53212",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanotyrannus_lancensis"
+    },
+    {
+        "id": "57099",
+        "name": "Timimus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 113.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timimus"
+    },
+    {
+        "id": "57100",
+        "name": "Timimus hermani",
+        "parent": "57099",
+        "rank": "species",
+        "ageMya": 113.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timimus_hermani"
+    },
+    {
+        "id": "395956",
+        "name": "Suskityrannus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 93.9,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Suskityrannus"
+    },
+    {
+        "id": "395957",
+        "name": "Suskityrannus hazelae",
+        "parent": "395956",
+        "rank": "species",
+        "ageMya": 93.9,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Suskityrannus_hazelae"
+    },
+    {
+        "id": "53001",
+        "name": "Coeluridae",
+        "parent": "58837",
+        "rank": "family",
+        "ageMya": 174.7,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Coeluridae"
+    },
+    {
+        "id": "372448",
+        "name": "Gualicho",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 110.1,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gualicho"
+    },
+    {
+        "id": "372449",
+        "name": "Gualicho shinyae",
+        "parent": "372448",
+        "rank": "species",
+        "ageMya": 110.1,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gualicho_shinyae"
+    },
+    {
+        "id": "424531",
+        "name": "Jinbeisaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jinbeisaurus"
+    },
+    {
+        "id": "424532",
+        "name": "Jinbeisaurus wangi",
+        "parent": "424531",
+        "rank": "species",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jinbeisaurus_wangi"
+    },
+    {
+        "id": "38605",
+        "name": "Dryptosaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 113.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dryptosaurus"
+    },
+    {
+        "id": "53032",
+        "name": "Dryptosaurus aquilunguis",
+        "parent": "38605",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dryptosaurus_aquilunguis"
+    },
+    {
+        "id": "68315",
+        "name": "Eotyrannus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 132.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Eotyrannus"
+    },
+    {
+        "id": "68317",
+        "name": "Eotyrannus lengi",
+        "parent": "68315",
+        "rank": "species",
+        "ageMya": 132.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Eotyrannus_lengi"
+    },
+    {
+        "id": "362111",
+        "name": "Teihivenator",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teihivenator"
+    },
+    {
+        "id": "54133",
+        "name": "Teihivenator macropus",
+        "parent": "362111",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teihivenator_macropus"
+    },
+    {
+        "id": "38610",
+        "name": "Alectrosaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alectrosaurus"
+    },
+    {
+        "id": "57253",
+        "name": "Alectrosaurus olseni",
+        "parent": "38610",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alectrosaurus_olseni"
+    },
+    {
+        "id": "348490",
+        "name": "Timurlengia",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 93.9,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timurlengia"
+    },
+    {
+        "id": "348491",
+        "name": "Timurlengia euotica",
+        "parent": "348490",
+        "rank": "species",
+        "ageMya": 93.9,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timurlengia_euotica"
+    },
+    {
+        "id": "58835",
+        "name": "Dilong",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dilong"
+    },
+    {
+        "id": "58836",
+        "name": "Dilong paradoxus",
+        "parent": "58835",
+        "rank": "species",
+        "ageMya": 125.77,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dilong_paradoxus"
+    },
+    {
         "id": "38606",
         "name": "Tyrannosauridae",
         "parent": "58837",
         "rank": "family",
         "ageMya": 125.77,
         "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosauridae"
+    },
+    {
+        "id": "57248",
+        "name": "Bagaraatan",
+        "parent": "38606",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bagaraatan"
+    },
+    {
+        "id": "57249",
+        "name": "Bagaraatan ostromi",
+        "parent": "57248",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bagaraatan_ostromi"
     },
     {
         "id": "65352",
@@ -16,44 +384,132 @@
         "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurinae"
     },
     {
+        "id": "289801",
+        "name": "Nanuqsaurus",
+        "parent": "65352",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanuqsaurus"
+    },
+    {
+        "id": "289802",
+        "name": "Nanuqsaurus hoglundi",
+        "parent": "289801",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanuqsaurus_hoglundi"
+    },
+    {
+        "id": "294801",
+        "name": "Alioramini",
+        "parent": "65352",
+        "rank": "tribe",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramini"
+    },
+    {
+        "id": "38609",
+        "name": "Alioramus",
+        "parent": "294801",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus"
+    },
+    {
+        "id": "57259",
+        "name": "Alioramus remotus",
+        "parent": "38609",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus_remotus"
+    },
+    {
+        "id": "294803",
+        "name": "Alioramus sinensis",
+        "parent": "38609",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus_sinensis"
+    },
+    {
+        "id": "424536",
+        "name": "Daspletosaurini",
+        "parent": "65352",
+        "rank": "informal",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurini"
+    },
+    {
+        "id": "38608",
+        "name": "Daspletosaurus",
+        "parent": "424536",
+        "rank": "genus",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus"
+    },
+    {
+        "id": "351539",
+        "name": "Daspletosaurus horneri",
+        "parent": "38608",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_horneri"
+    },
+    {
+        "id": "468710",
+        "name": "Daspletosaurus wilsoni",
+        "parent": "38608",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_wilsoni"
+    },
+    {
+        "id": "57258",
+        "name": "Daspletosaurus torosus",
+        "parent": "38608",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_torosus"
+    },
+    {
+        "id": "424537",
+        "name": "Thanatotheristes",
+        "parent": "424536",
+        "rank": "genus",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Thanatotheristes"
+    },
+    {
+        "id": "424538",
+        "name": "Thanatotheristes degrootorum",
+        "parent": "424537",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Thanatotheristes_degrootorum"
+    },
+    {
+        "id": "494873",
+        "name": "Asiatyrannus",
+        "parent": "65352",
+        "rank": "genus",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Asiatyrannus"
+    },
+    {
+        "id": "494874",
+        "name": "Asiatyrannus xui",
+        "parent": "494873",
+        "rank": "species",
+        "ageMya": 72.2,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Asiatyrannus_xui"
+    },
+    {
         "id": "503935",
         "name": "Teratophoneini",
         "parent": "65352",
         "rank": "informal",
         "ageMya": 85.7,
         "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneini"
-    },
-    {
-        "id": "176780",
-        "name": "Teratophoneus",
-        "parent": "503935",
-        "rank": "genus",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneus"
-    },
-    {
-        "id": "176781",
-        "name": "Teratophoneus curriei",
-        "parent": "176780",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneus_curriei"
-    },
-    {
-        "id": "435346",
-        "name": "Dynamoterror",
-        "parent": "503935",
-        "rank": "genus",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Dynamoterror"
-    },
-    {
-        "id": "435347",
-        "name": "Dynamoterror dynastes",
-        "parent": "435346",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Dynamoterror_dynastes"
     },
     {
         "id": "163807",
@@ -96,20 +552,36 @@
         "wikiUrl": "https://en.wikipedia.org/wiki/Labocania_anomala"
     },
     {
-        "id": "289801",
-        "name": "Nanuqsaurus",
-        "parent": "65352",
+        "id": "435346",
+        "name": "Dynamoterror",
+        "parent": "503935",
         "rank": "genus",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Nanuqsaurus"
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dynamoterror"
     },
     {
-        "id": "289802",
-        "name": "Nanuqsaurus hoglundi",
-        "parent": "289801",
+        "id": "435347",
+        "name": "Dynamoterror dynastes",
+        "parent": "435346",
         "rank": "species",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Nanuqsaurus_hoglundi"
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dynamoterror_dynastes"
+    },
+    {
+        "id": "176780",
+        "name": "Teratophoneus",
+        "parent": "503935",
+        "rank": "genus",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneus"
+    },
+    {
+        "id": "176781",
+        "name": "Teratophoneus curriei",
+        "parent": "176780",
+        "rank": "species",
+        "ageMya": 83.6,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneus_curriei"
     },
     {
         "id": "92294",
@@ -118,22 +590,6 @@
         "rank": "tribe",
         "ageMya": 89.8,
         "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurini"
-    },
-    {
-        "id": "53224",
-        "name": "Tarbosaurus",
-        "parent": "92294",
-        "rank": "genus",
-        "ageMya": 89.8,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Tarbosaurus"
-    },
-    {
-        "id": "63705",
-        "name": "Tarbosaurus bataar",
-        "parent": "53224",
-        "rank": "species",
-        "ageMya": 89.8,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Tarbosaurus_bataar"
     },
     {
         "id": "38613",
@@ -160,6 +616,22 @@
         "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurus_rex"
     },
     {
+        "id": "53224",
+        "name": "Tarbosaurus",
+        "parent": "92294",
+        "rank": "genus",
+        "ageMya": 89.8,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tarbosaurus"
+    },
+    {
+        "id": "63705",
+        "name": "Tarbosaurus bataar",
+        "parent": "53224",
+        "rank": "species",
+        "ageMya": 89.8,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tarbosaurus_bataar"
+    },
+    {
         "id": "182140",
         "name": "Zhuchengtyrannus",
         "parent": "92294",
@@ -176,22 +648,6 @@
         "wikiUrl": "https://en.wikipedia.org/wiki/Zhuchengtyrannus_magnus"
     },
     {
-        "id": "494873",
-        "name": "Asiatyrannus",
-        "parent": "65352",
-        "rank": "genus",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Asiatyrannus"
-    },
-    {
-        "id": "494874",
-        "name": "Asiatyrannus xui",
-        "parent": "494873",
-        "rank": "species",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Asiatyrannus_xui"
-    },
-    {
         "id": "294659",
         "name": "Lythronax",
         "parent": "65352",
@@ -206,110 +662,6 @@
         "rank": "species",
         "ageMya": 83.6,
         "wikiUrl": "https://en.wikipedia.org/wiki/Lythronax_argestes"
-    },
-    {
-        "id": "424536",
-        "name": "Daspletosaurini",
-        "parent": "65352",
-        "rank": "informal",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurini"
-    },
-    {
-        "id": "38608",
-        "name": "Daspletosaurus",
-        "parent": "424536",
-        "rank": "genus",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus"
-    },
-    {
-        "id": "57258",
-        "name": "Daspletosaurus torosus",
-        "parent": "38608",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_torosus"
-    },
-    {
-        "id": "468710",
-        "name": "Daspletosaurus wilsoni",
-        "parent": "38608",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_wilsoni"
-    },
-    {
-        "id": "351539",
-        "name": "Daspletosaurus horneri",
-        "parent": "38608",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_horneri"
-    },
-    {
-        "id": "424537",
-        "name": "Thanatotheristes",
-        "parent": "424536",
-        "rank": "genus",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Thanatotheristes"
-    },
-    {
-        "id": "424538",
-        "name": "Thanatotheristes degrootorum",
-        "parent": "424537",
-        "rank": "species",
-        "ageMya": 83.6,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Thanatotheristes_degrootorum"
-    },
-    {
-        "id": "294801",
-        "name": "Alioramini",
-        "parent": "65352",
-        "rank": "tribe",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramini"
-    },
-    {
-        "id": "38609",
-        "name": "Alioramus",
-        "parent": "294801",
-        "rank": "genus",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus"
-    },
-    {
-        "id": "294803",
-        "name": "Alioramus sinensis",
-        "parent": "38609",
-        "rank": "species",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus_sinensis"
-    },
-    {
-        "id": "57259",
-        "name": "Alioramus remotus",
-        "parent": "38609",
-        "rank": "species",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus_remotus"
-    },
-    {
-        "id": "57248",
-        "name": "Bagaraatan",
-        "parent": "38606",
-        "rank": "genus",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Bagaraatan"
-    },
-    {
-        "id": "57249",
-        "name": "Bagaraatan ostromi",
-        "parent": "57248",
-        "rank": "species",
-        "ageMya": 72.2,
-        "wikiUrl": "https://en.wikipedia.org/wiki/Bagaraatan_ostromi"
     },
     {
         "id": "169801",
@@ -366,5 +718,85 @@
         "rank": "species",
         "ageMya": 83.6,
         "wikiUrl": "https://en.wikipedia.org/wiki/Albertosaurus_sarcophagus"
+    },
+    {
+        "id": "38629",
+        "name": "Stokesosaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 154.8,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Stokesosaurus"
+    },
+    {
+        "id": "64493",
+        "name": "Stokesosaurus clevelandi",
+        "parent": "38629",
+        "rank": "species",
+        "ageMya": 154.8,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Stokesosaurus_clevelandi"
+    },
+    {
+        "id": "509676",
+        "name": "Khankhuuluu",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Khankhuuluu"
+    },
+    {
+        "id": "509677",
+        "name": "Khankhuuluu mongoliensis",
+        "parent": "509676",
+        "rank": "species",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Khankhuuluu_mongoliensis"
+    },
+    {
+        "id": "399346",
+        "name": "Moros",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Moros"
+    },
+    {
+        "id": "399347",
+        "name": "Moros intrepidus",
+        "parent": "399346",
+        "rank": "species",
+        "ageMya": 100.5,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Moros_intrepidus"
+    },
+    {
+        "id": "65079",
+        "name": "Appalachiosaurus",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 85.7,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Appalachiosaurus"
+    },
+    {
+        "id": "65080",
+        "name": "Appalachiosaurus montgomeriensis",
+        "parent": "65079",
+        "rank": "species",
+        "ageMya": 85.7,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Appalachiosaurus_montgomeriensis"
+    },
+    {
+        "id": "146099",
+        "name": "Xiongguanlong",
+        "parent": "58837",
+        "rank": "genus",
+        "ageMya": 121.4,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Xiongguanlong"
+    },
+    {
+        "id": "146100",
+        "name": "Xiongguanlong baimoensis",
+        "parent": "146099",
+        "rank": "species",
+        "ageMya": 121.4,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Xiongguanlong_baimoensis"
     }
 ]
