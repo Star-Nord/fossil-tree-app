@@ -1,0 +1,466 @@
+[
+    {
+        "id": "tyrannosauroidea",
+        "name": "Tyrannosauroidea",
+        "parent": null,
+        "rank": "superfamily",
+        "ageMya": 166,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosauroidea"
+    },
+    {
+        "id": "proceratosauridae",
+        "name": "Proceratosauridae",
+        "parent": "tyrannosauroidea",
+        "rank": "family",
+        "ageMya": 166,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Proceratosauridae"
+    },
+    {
+        "id": "guanlong-wucaii",
+        "name": "Guanlong wucaii",
+        "parent": "proceratosauridae",
+        "rank": "species",
+        "ageMya": 160,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Guanlong"
+    },
+    {
+        "id": "mrca-proceratosauridae-1",
+        "name": null,
+        "parent": "proceratosauridae",
+        "rank": "node",
+        "ageMya": 166,
+        "wikiUrl": null
+    },
+    {
+        "id": "proceratosaurus-bradleyi",
+        "name": "Proceratosaurus bradleyi",
+        "parent": "mrca-proceratosauridae-1",
+        "rank": "species",
+        "ageMya": 166,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Proceratosaurus_bradleyi"
+    },
+    { 
+        "id": "mrca-proceratosauridae-2",
+        "name": null, 
+        "parent": "mrca-proceratosauridae-1",
+        "rank": "node",
+        "ageMya": 166,
+        "wikiUrl": null
+    },
+    {
+        "id": "kileskus-aristotocus",
+        "name": "Kileskus aristotocus",
+        "parent": "mrca-proceratosauridae-2",
+        "rank": "species",
+        "ageMya": 166,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kileskus_aristotocus"
+    },
+    { 
+        "id": "mrca-proceratosauridae-3",
+        "name": null, 
+        "parent": "mrca-proceratosauridae-2",
+        "rank": "node",
+        "ageMya": 166,
+        "wikiUrl": null
+    },
+    { 
+        "id": "sinotyrannus-kazuoensis",
+        "name": "Sinotyrannus kazuoensis",
+        "parent": "mrca-proceratosauridae-3",
+        "rank": "species",
+        "ageMya": 124,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sinotyrannus_kazuoensis"
+    },
+    { 
+        "id": "yutyrannus-huali",
+        "name": "Yutyrannus huali",
+        "parent": "mrca-proceratosauridae-3",
+        "rank": "species",
+        "ageMya": 125,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Yutyrannus_huali"
+    },
+    {
+        "id": "pantyrannosauria",
+        "name": "Pantyrannosauria",
+        "parent": "theropoda",
+        "rank": "family",
+        "ageMya": 166,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Pantyrannosauria"
+    },
+    {
+        "id": "mrca-pantyrannosauria-1",
+        "name": null,
+        "parent": "pantyrannosauria",
+        "rank": "node",
+        "ageMya": 164,
+        "wikiUrl": null
+    },
+    {
+        "id": "aviatyrannis-jurassica",
+        "name": "Aviatyrannis jurassica",
+        "parent": "mrca-pantyrannosauria-1",
+        "rank": "species",
+        "ageMya": 160,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Aviatyrannis"
+    },
+    {
+        "id": "mrca-pantyrannosauria-2",
+        "name": null,
+        "parent": "mrca-pantyrannosauria-1",
+        "rank": "node",
+        "ageMya": 162,
+        "wikiUrl": null
+    },
+    {
+        "id": "dilong-paradoxus",
+        "name": "Dilong paradoxus",
+        "parent": "mrca-pantyrannosauria-2",
+        "rank": "species",
+        "ageMya": 130,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dilong_paradoxus"
+    },
+    {
+        "id": "mrca-pantyrannosauria-3",
+        "name": null,
+        "parent": "mrca-pantyrannosauria-2",
+        "rank": "node",
+        "ageMya": 160,
+        "wikiUrl": null
+    },
+    {
+        "id": "santanaraptor-placidus",
+        "name": "Santanaraptor placidus",
+        "parent": "mrca-pantyrannosauria-3",
+        "rank": "species",
+        "ageMya": 112,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Santanaraptor"
+    },
+    {
+        "id": "timimus-hermani",
+        "name": "Timimus hermani",
+        "parent": "mrca-pantyrannosauria-3",
+        "rank": "species",
+        "ageMya": 106,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timimus"
+    },
+    {
+        "id": "mrca-pantyrannosauria-4",
+        "name": null,
+        "parent": "mrca-pantyrannosauria-3",
+        "rank": "node",
+        "ageMya": 158,
+        "wikiUrl": null
+    },
+    {
+        "id": "stokesosauridae",
+        "name": "Stokesosauridae",
+        "parent": "mrca-pantyrannosauria-4",
+        "rank": "family",
+        "ageMya": 156,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Stokesosauridae"
+    },
+    {
+        "id": "stokesosaurus",
+        "name": "Stokesosaurus clevelandi",
+        "parent": "stokesosauridae",
+        "rank": "species",
+        "ageMya": 156,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Stokesosaurus"
+    },
+    {
+        "id": "juratyrant-langhami",
+        "name": "Juratyrant langhami",
+        "parent": "stokesosauridae",
+        "rank": "species",
+        "ageMya": 149,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Juratyrant"
+    },
+    {
+        "id": "eotyrannus-lengi",
+        "name": "Eotyrannus lengi",
+        "parent": "stokesosauridae",
+        "rank": "species",
+        "ageMya": 130,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Eotyrannus"
+    },
+    {
+        "id": "mrca-pantyrannosauria-5",
+        "name": null,
+        "parent": "mrca-pantyrannosauria-4",
+        "rank": "node",
+        "ageMya": 126,
+        "wikiUrl": null
+    },
+    {
+        "id": "xiongguanlong-baimoensis",
+        "name": "Xiongguanlong baimoensis",
+        "parent": "mrca-pantyrannosauria-5",
+        "rank": "species",
+        "ageMya": 124,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Xiongguanlong"
+    },
+    {
+        "id": "mrca-pantyrannosauria-6",
+        "name": null,
+        "parent": "mrca-pantyrannosauria-5",
+        "rank": "node",
+        "ageMya": 105,
+        "wikiUrl": null
+    },
+    {
+        "id": "alectrosaurus-olseni",
+        "name": "Alectrosaurus olseni",
+        "parent": "mrca-pantyrannosauria-6",
+        "rank": "species",
+        "ageMya": 102,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alectrosaurus"
+    },
+    {
+        "id": "timurlengia-euotica",
+        "name": "Timurlengia euotica",
+        "parent": "mrca-pantyrannosauria-6",
+        "rank": "species",
+        "ageMya": 92,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Timurlengia"
+    },
+    {
+        "id": "eutyrannosauria",
+        "name": "Eutyrannosauria",
+        "parent": "mrca-pantyrannosauria-6",
+        "rank": "family",
+        "ageMya": 90,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Eutyrannosauria"
+    },
+    {
+        "id": "dryptosaurus-aquilunguis",
+        "name": "Dryptosaurus aquilunguis",
+        "parent": "eutyrannosauria",
+        "rank": "species",
+        "ageMya": 67,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dryptosaurus"
+    },
+    {
+        "id": "mrca-eutyrannosauria-1",
+        "name": null,
+        "parent": "eutyrannosauria",
+        "rank": "node",
+        "ageMya": 87,
+        "wikiUrl": null
+    },
+    {
+        "id": "appalachiosaurus-montgomeriensis",
+        "name": "Appalachiosaurus montgomeriensis",
+        "parent": "mrca-eutyrannosauria-1",
+        "rank": "species",
+        "ageMya": 82,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Appalachiosaurus"
+    },
+    {
+        "id": "mrca-eutyrannosauria-2",
+        "name": null,
+        "parent": "mrca-eutyrannosauria-1",
+        "rank": "node",
+        "ageMya": 85,
+        "wikiUrl": null
+    },
+    {
+        "id": "bistahieversor-sealeyi",
+        "name": "Bistahieversor sealeyi",
+        "parent": "mrca-eutyrannosauria-2",
+        "rank": "species",
+        "ageMya": 75,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bistahieversor"
+    },
+    {
+        "id": "tyrannosauridae",
+        "name": "Tyrannosauridae",
+        "parent": "mrca-eutyrannosauria-2",
+        "rank": "family",
+        "ageMya": 83,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosauridae"
+    },
+    {
+        "id": "albertosaurinae",
+        "name": "Albertosaurinae",
+        "parent": "tyrannosauridae",
+        "rank": "subfamily",
+        "ageMya": 76,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Albertosaurinae"
+    },
+    {
+        "id": "gorgosaurus-libratus",
+        "name": "Gorgosaurus libratus",
+        "parent": "albertosaurinae",
+        "rank": "species",
+        "ageMya": 76,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gorgosaurus"
+    },
+    {
+        "id": "albertosaurus-sarcophagus",
+        "name": "Albertosaurus sarcophagus",
+        "parent": "albertosaurinae",
+        "rank": "species",
+        "ageMya": 73,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Albertosaurus"
+    },
+    {
+        "id": "tyrannosaurinae",
+        "name": "Tyrannosaurinae",
+        "parent": "tyrannosauridae",
+        "rank": "subfamily",
+        "ageMya": 83,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurinae"
+    },
+    {
+        "id": "alioramini",
+        "name": "Alioramini",
+        "parent": "tyrannosaurinae",
+        "rank": "tribe",
+        "ageMya": 70,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramini"
+    },
+    {
+        "id": "qianzhousaurus-sinensis",
+        "name": "Qianzhousaurus sinensis",
+        "parent": "alioramini",
+        "rank": "species",
+        "ageMya": 70,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Qianzhousaurus"
+    },
+    {
+        "id": "alioramus",
+        "name": "Alioramus",
+        "parent": "alioramini",
+        "rank": "genus",
+        "ageMya": 70,
+        "wikiUrl": null
+    },
+    {
+        "id": "alioramus-remotus",
+        "name": "Alioramus remotus",
+        "parent": "alioramus",
+        "rank": "species",
+        "ageMya": 70,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus"
+    },
+    {
+        "id": "alioramus-altai",
+        "name": "Alioramus altai",
+        "parent": "alioramus",
+        "rank": "species",
+        "ageMya": 70,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Alioramus"
+    },
+    {
+        "id": "mrca-tyrannosaurinae-1",
+        "name": null,
+        "parent": "tyrannosaurinae",
+        "rank": "node",
+        "ageMya": 83,
+        "wikiUrl": null
+    },
+    {
+        "id": "nanuqsaurus-hoglundi",
+        "name": "Nanuqsaurus hoglundi",
+        "parent": "mrca-tyrannosaurinae-1",
+        "rank": "species",
+        "ageMya": 73,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nanuqsaurus"
+    },
+    {
+        "id": "teratophoneini",
+        "name": "Teratophoneini",
+        "parent": "tyrannosauridae",
+        "rank": "tribe",
+        "ageMya": 83,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneini"
+    },
+    {
+        "id": "teratophoneus-curriei",
+        "name": "Teratophoneus curriei",
+        "parent": "teratophoneini",
+        "rank": "species",
+        "ageMya": 76,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teratophoneus"
+    },
+    {
+        "id": "lythronax-argestes",
+        "name": "Lythronax argestes",
+        "parent": "teratophoneini",
+        "rank": "species",
+        "ageMya": 82,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Lythronax"
+    },
+    {
+        "id": "mrca-tyrannosaurinae-2",
+        "name": null,
+        "parent": "mrca-tyrannosaurinae-1",
+        "rank": "node",
+        "ageMya": 83,
+        "wikiUrl": null
+    },
+    {
+        "id": "daspletosaurini",
+        "name": "Daspletosaurini",
+        "parent": "mrca-tyrannosaurinae-2",
+        "rank": "tribe",
+        "ageMya": 79,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurini"
+    },
+    {
+        "id": "daspletosaurus-torosus",
+        "name": "Daspletosaurus torosus",
+        "parent": "daspletosaurini",
+        "rank": "species",
+        "ageMya": 79,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_torosus"
+    },
+    {
+        "id": "daspletosaurus-horneri",
+        "name": "Daspletosaurus horneri",
+        "parent": "daspletosaurini",
+        "rank": "species",
+        "ageMya": 79,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Daspletosaurus_horneri"
+    },
+    {
+        "id": "tyrannosaurini",
+        "name": "Tyrannosaurini",
+        "parent": "mrca-tyrannosaurinae-2",
+        "rank": "tribe",
+        "ageMya": 80,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurini"
+    },
+    {
+        "id": "zhuchengtyrannus-magnus",
+        "name": "Zhuchengtyrannus magnus",
+        "parent": "tyrannosaurini",
+        "rank": "species",
+        "ageMya": 79,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Zhuchengtyrannus_magnus"
+    },
+    {
+        "id": "mrca-tyrannosaurini-1",
+        "name": null,
+        "parent": "tyrannosaurini",
+        "rank": "node",
+        "ageMya": 80,
+        "wikiUrl": null
+    },
+    {
+        "id": "tarbosaurus-bataar",
+        "name": "Tarbosaurus bataar",
+        "parent": "mrca-tyrannosaurini-1",
+        "rank": "species",
+        "ageMya": 72,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tarbosaurus_bataar"
+    },
+    {
+        "id": "tyrannosaurus-rex",
+        "name": "Tyrannosaurus rex",
+        "parent": "mrca-tyrannosaurini-1",
+        "rank": "species",
+        "ageMya": 69,
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tyrannosaurus_rex"
+    }
+]
