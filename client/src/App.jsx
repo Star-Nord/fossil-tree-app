@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import TreeCanvas from "./TreeCanvas.jsx";
 import InfoPanel from "./InfoPanel.jsx";
+import CreatureArt from "./CreatureArt.jsx";
 import Welcome from "./Welcome.jsx";
 import { loadTaxa } from "./data.js";
-import { buildTree, period } from "./tree.js";
+import { buildTree, period, PERIODS } from "./tree.js";
 
-const PLACES = ["Tyrannosaurus rex", "Tyrannosauridae", "Proceratosauridae", "Yutyrannus huali", "Albertosaurinae"];
+const PLACES = ["Tyrannosaurus rex", "Triceratops", "Stegosaurus", "Velociraptor", "Brachiosaurus", "Aves"];
 
 export default function App() {
   const [data, setData] = useState(null);
@@ -32,6 +33,9 @@ export default function App() {
   const q = query.trim().toLowerCase();
   const results = q ? tree.nodes.filter((n) => n.name?.toLowerCase().includes(q)).slice(0, 8) : [];
   const places = PLACES.map((name) => tree.nodes.find((n) => n.name === name)).filter(Boolean);
+  // the key only lists periods that appear in the data
+  const present = new Set(tree.nodes.map((n) => period(n.ageMya).name));
+  const key = [...PERIODS].reverse().map(([age]) => period(age)).concat(period(null)).filter((p) => present.has(p.name));
   const home = () => {
     setSelected(null);
     canvas.current.flyTo(tree.root);
@@ -39,6 +43,7 @@ export default function App() {
 
   return (
     <main>
+      {selected && <CreatureArt key={`art-${selected.id}`} node={selected} />}
       <TreeCanvas ref={canvas} tree={tree} selected={selected} onSelect={select} />
 
       <header>
@@ -59,8 +64,8 @@ export default function App() {
       </header>
 
       <div className="legend">
-        {[166, 120, 80].map((a) => (
-          <span key={a}><i style={{ background: period(a).color }} />{period(a).name}</span>
+        {key.map((p) => (
+          <span key={p.name}><i style={{ background: p.color }} />{p.name}</span>
         ))}
         <small>{source} · scroll or pinch to zoom, drag to move</small>
       </div>
@@ -71,7 +76,7 @@ export default function App() {
         <button onClick={home} aria-label="Show whole tree">⌂</button>
       </div>
 
-      {selected && <InfoPanel node={selected} onGo={go} onClose={() => setSelected(null)} />}
+      {selected && <InfoPanel key={selected.id} node={selected} onGo={go} onClose={() => setSelected(null)} />}
     </main>
   );
 }

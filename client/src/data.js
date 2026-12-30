@@ -1,4 +1,4 @@
-import sample from "./data/fossil_database.json";
+import sample from "./data/taxa.json";
 
 // Uses the backend if VITE_API_URL is set in client/.env, otherwise the example file.
 export async function loadTaxa() {

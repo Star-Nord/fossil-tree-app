@@ -1,8 +1,12 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from "react";
-import { label, period } from "./tree.js";
+import { ageText, label, period, screenWidth } from "./tree.js";
+import { startEffects } from "./effects.js";
+import "./effects.css";
 
 const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, ref) {
   const canvasRef = useRef(null);
+  const fxRef = useRef(null);
+  const shown = useRef([]); // branches on screen, for the animations
   const view = useRef({ k: 1, x: 0, y: 0 });
   const api = useRef({});
   const selectedRef = useRef(selected);
@@ -17,6 +21,7 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
     const canvas = canvasRef.current;
     const ctx = canvas.getContext("2d");
     let width = 0, height = 0, frame = 0, anim = 0;
+    let labels = [];
 
     const draw = () => {
       cancelAnimationFrame(frame);
@@ -47,10 +52,10 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
       const k = view.current.k;
       const x1 = sx(n.x), y1 = sy(n.y), x2 = sx(n.tx), y2 = sy(n.ty);
       const parentAngle = n.from ?? 0;
-      const bend = n.len * k * 0.45;
+      const bend = n.len * k * 0.3;
       ctx.strokeStyle = "#c9a27e";
       ctx.lineCap = "round";
-      ctx.lineWidth = Math.max(n.len * k * 0.09, 0.8);
+      ctx.lineWidth = Math.max(screenWidth(n, k), 0.8);
       ctx.beginPath();
       ctx.moveTo(x1, y1);
       ctx.quadraticCurveTo(x1 + Math.sin(parentAngle) * bend, y1 - Math.cos(parentAngle) * bend, x2, y2);
@@ -60,13 +65,14 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
     function drawBranches(n) {
       if (n.r * view.current.k < 1 || !visible(n)) return;
       branch(n);
+      shown.current.push(n);
       n.children.forEach(drawBranches);
     }
 
     function drawNodes(n) {
       if (n.r * view.current.k < 1 || !visible(n)) return;
       // size on screen: the leaf radius, or the length of the branch
-      const R = (n.children.length ? n.len : n.lr) * view.current.k;
+      const R = (n.children.length ? n.cr : n.lr) * view.current.k;
       if (R < 1 || n.virtual) return n.children.forEach(drawNodes);
       const chosen = selectedRef.current === n;
       const { color } = period(n.ageMya);
@@ -93,33 +99,45 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
         const big = Math.min(R * 0.24, 34);
         text(first, x, y - (rest.length ? big * 0.6 : 0), big, R * 1.6, dark, true);
         if (rest.length) text(rest.join(" "), x, y + big * 0.6, big, R * 1.6, dark, true);
-        if (R > 90) text(`${n.ageMya} million years ago`, x, y + R * 0.42, Math.min(R * 0.1, 16), R * 1.4, dark);
+        if (R > 90) text(ageText(n.ageMya), x, y + R * 0.42, Math.min(R * 0.1, 16), R * 1.4, dark);
         return;
       }
 
       n.children.forEach(drawNodes);
       const x = sx(n.tx), y = sy(n.ty);
-      const d = n.name ? Math.max(R * 0.1, 3) : Math.max(R * 0.045, 2);
+      const w = screenWidth(n, view.current.k);
+      const d = n.name ? Math.min(Math.max(w * 0.9, 3), 40) : Math.min(Math.max(w * 0.6, 2), 16);
       ctx.fillStyle = chosen ? "#fff" : n.name ? color : "#f2d9bd";
       ctx.beginPath();
       ctx.arc(x, y, d, 0, Math.PI * 2);
       ctx.fill();
-      if (n.name && R > 34) {
-        const size = Math.max(11, Math.min(R * 0.1, 22));
+      if (n.name && R > 60) labels.push({ name: n.name, x, y: y + d + 3, R });
+    }
+
+    // Biggest groups are named first; a name that would cover another one waits until you zoom in
+    function drawLabels() {
+      const taken = [];
+      for (const { name, x, y, R } of labels.sort((a, b) => b.R - a.R)) {
+        const size = Math.max(11, Math.min(R * 0.05, 22));
         ctx.font = `600 ${size}px system-ui, sans-serif`;
-        const w = ctx.measureText(n.name).width + size;
+        const w = ctx.measureText(name).width + size, h = size * 1.6, left = x - w / 2;
+        if (taken.some((t) => left < t.left + t.w && left + w > t.left && y < t.y + t.h && y + h > t.y)) continue;
+        taken.push({ left, y, w, h });
         ctx.fillStyle = "rgba(16,19,41,.85)";
         ctx.beginPath();
-        ctx.roundRect(x - w / 2, y + d + 3, w, size * 1.6, size);
+        ctx.roundRect(left, y, w, h, size);
         ctx.fill();
-        text(n.name, x, y + d + 3 + size * 0.8, size, w, "#fff");
+        text(name, x, y + size * 0.8, size, w, "#fff");
       }
     }
 
     function render() {
       ctx.clearRect(0, 0, width, height);
+      shown.current = [];
       drawBranches(tree.root);
+      labels = [];
       drawNodes(tree.root);
+      drawLabels();
     }
 
     // Where a node should end up on screen when we fly to it
@@ -152,7 +170,7 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
       cancelAnimationFrame(anim);
       const v = view.current;
       const home = target(tree.root).k;
-      const k = Math.min(Math.max(v.k * factor, home * 0.5), home * 5000);
+      const k = Math.min(Math.max(v.k * factor, home * 0.5), Math.max(home * 5000, 400));
       const f = k / v.k;
       view.current = { k, x: px - (px - v.x) * f, y: py - (py - v.y) * f };
       draw();
@@ -164,9 +182,9 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
       const walk = (n) => {
         if (n.r * view.current.k < 4 || !visible(n)) return;
         const leaf = !n.children.length;
-        const R = (leaf ? n.lr : n.len) * view.current.k;
+        const R = leaf ? n.lr * view.current.k : screenWidth(n, view.current.k);
         const x = sx(leaf ? n.lx : n.tx), y = sy(leaf ? n.ly : n.ty);
-        if (!n.virtual && Math.hypot(px - x, py - y) <= (leaf ? R : Math.max(R * 0.12, 12))) found = n;
+        if (!n.virtual && Math.hypot(px - x, py - y) <= (leaf ? R : Math.min(Math.max(R, 12), 40))) found = n;
         n.children.forEach(walk);
       };
       walk(tree.root);
@@ -220,7 +238,7 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
     const wheel = (e) => {
       e.preventDefault();
       const p = pos(e);
-      zoomAt(Math.exp(-e.deltaY * 0.0015), p.x, p.y);
+      zoomAt(Math.exp(-e.deltaY * 0.003), p.x, p.y);
     };
     const resize = () => {
       const dpr = window.devicePixelRatio || 1;
@@ -243,7 +261,10 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
     resize();
     api.current.redraw = draw;
 
+    const stopEffects = startEffects(fxRef.current, { tree, view, selected: selectedRef, shown });
+
     return () => {
+      stopEffects();
       cancelAnimationFrame(frame);
       cancelAnimationFrame(anim);
       canvas.removeEventListener("pointerdown", down);
@@ -257,7 +278,12 @@ const TreeCanvas = forwardRef(function TreeCanvas({ tree, selected, onSelect }, 
 
   useEffect(() => api.current.redraw?.(), [selected]);
 
-  return <canvas ref={canvasRef} aria-label="Zoomable fossil family tree. Use the search box to find a species." />;
+  return (
+    <>
+      <canvas ref={canvasRef} aria-label="Zoomable fossil family tree. Use the search box to find a species." />
+      <canvas ref={fxRef} className="fx" aria-hidden="true" />
+    </>
+  );
 });
 
 export default TreeCanvas;

@@ -3,15 +3,17 @@ import { period } from "./tree.js";
 import "./welcome.css";
 
 const FEATURES = [
-  ["🔭", "Deep zoom", "Start with the whole family, then dive in until a single species fills your screen."],
+  ["🔭", "Deep zoom", "Start with every dinosaur, then dive in until a single species fills your screen."],
   ["🛰️", "Instant search", "Type a name and fly straight to its leaf."],
   ["🧬", "Family lines", "Click any species to trace the groups it belongs to."],
 ];
 
 const ERAS = [
-  [166, "166 – 145 million years ago", "Early members of the tyrannosaur family appear."],
-  [120, "145 – 100.5 million years ago", "The family spreads and takes on new shapes, including feathered Yutyrannus."],
-  [80, "100.5 – 66 million years ago", "Giants such as Tyrannosaurus rex rule as top predators."],
+  [240, "251.9 – 201.4 million years ago", "The first dinosaurs appear."],
+  [166, "201.4 – 145 million years ago", "Giant long-necked sauropods roam, and early birds take to the air."],
+  [120, "145 – 100.5 million years ago", "Dinosaurs spread into many new shapes, including feathered hunters."],
+  [80, "100.5 – 66 million years ago", "Tyrannosaurus and Triceratops live near the end of this age."],
+  [30, "66 million years ago – today", "An asteroid impact ends the age of giants, but birds carry the family on."],
 ];
 
 // Glowing dots that drift and join up when they are close
@@ -71,7 +73,12 @@ export default function Welcome({ taxa, onEnter }) {
     return () => seen.disconnect();
   }, []);
 
-  const species = useMemo(() => taxa.filter((t) => t.rank === "species").map((t) => t.name), [taxa]);
+  // a sample of names for the scrolling strip (thousands would make it race and lag)
+  const species = useMemo(() => {
+    const all = taxa.filter((t) => t.rank === "species").map((t) => t.name);
+    const step = Math.max(1, Math.floor(all.length / 50));
+    return all.filter((_, i) => i % step === 0).slice(0, 50);
+  }, [taxa]);
   const jump = (id) => page.current.querySelector(id).scrollIntoView({ behavior: "smooth" });
 
   return (
@@ -83,7 +90,7 @@ export default function Welcome({ taxa, onEnter }) {
         <div className="hero-text">
           <p className="kicker">Welcome to Tyrant Tree</p>
           <h1>Where ancient giants meet the future</h1>
-          <p className="sub">Travel 166 million years through the tyrannosaur family, one glowing branch at a time.</p>
+          <p className="sub">Travel 247 million years through the dinosaur family, birds included, one glowing branch at a time.</p>
           <button className="cta" onClick={onEnter}>Explore the tree →</button>
           <button className="ghost" onClick={() => jump("#about")}>About us</button>
         </div>
@@ -112,7 +119,7 @@ export default function Welcome({ taxa, onEnter }) {
         <ol className="timeline">
           {ERAS.map(([age, when, body]) => (
             <li key={age} className="reveal" style={{ "--c": period(age).color }}>
-              <h3>{period(age).name}</h3>
+              <h3>{age < 66 ? "After the impact" : period(age).name}</h3>
               <small>{when}</small>
               <p>{body}</p>
             </li>
@@ -123,7 +130,7 @@ export default function Welcome({ taxa, onEnter }) {
       <section id="about" className="block">
         <div className="about reveal">
           <h2>About us</h2>
-          <p>We are a student team who think fossils deserve better than a long list. Tyrant Tree turns the tyrannosaur family into a living map you can wander through.</p>
+          <p>We are a student team who think fossils deserve better than a long list. Tyrant Tree turns the dinosaur family into a living map you can wander through.</p>
           <p>Built as our Web Apps group project with MongoDB, Express, React and Node.js.</p>
           <button className="cta" onClick={onEnter}>Start exploring →</button>
         </div>
@@ -134,7 +141,7 @@ export default function Welcome({ taxa, onEnter }) {
         <div className="cols">
           <div>
             <h3>Tyrant<span>Tree</span></h3>
-            <p>Explore the family of the tyrant lizards.</p>
+            <p>Explore the dinosaur family, from the first to the birds of today.</p>
           </div>
           <div>
             <h4>Visit</h4>
@@ -144,7 +151,7 @@ export default function Welcome({ taxa, onEnter }) {
           </div>
           <div>
             <h4>Learn more</h4>
-            <a href="https://en.wikipedia.org/wiki/Tyrannosauroidea" target="_blank" rel="noreferrer">Wikipedia</a>
+            <a href="https://en.wikipedia.org/wiki/Dinosaur" target="_blank" rel="noreferrer">Wikipedia</a>
             <a href="https://paleobiodb.org" target="_blank" rel="noreferrer">Paleobiology Database</a>
           </div>
         </div>

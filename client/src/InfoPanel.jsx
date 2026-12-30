@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { label, period } from "./tree.js";
+import { ageText, label, period } from "./tree.js";
 
 export default function InfoPanel({ node, onGo, onClose }) {
   const [wiki, setWiki] = useState(null);
@@ -26,7 +26,7 @@ export default function InfoPanel({ node, onGo, onClose }) {
       <span className="tag" style={{ background: period(node.ageMya).color }}>{period(node.ageMya).name}</span>
       <h2>{label(node)}</h2>
       <p className="meta">
-        {node.rank === "node" ? "Branching point" : node.rank} · {node.ageMya} million years ago
+        {node.rank === "node" ? "Branching point" : node.rank} · {ageText(node.ageMya)}
         {node.children.length > 0 && ` · ${node.leaves} tips`}
       </p>
       {wiki?.thumbnail && <img src={wiki.thumbnail.source} alt={label(node)} />}

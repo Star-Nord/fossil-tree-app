@@ -1,8 +1,8 @@
 # Tyrant Tree (React front-end)
 
-A zoomable tree of tyrannosauroids, built with React and Vite.
+A zoomable tree of dinosaurs, birds included,, built with React and Vite.
 
-## Run it (example data, no database needed)
+## Run it (saved data, no database needed)
 1. Install Node.js 22 or newer.
 2. Put this `client` folder inside your `fossil-tree-app` folder, next to `server.js`.
 3. In the VS Code terminal:

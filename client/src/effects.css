@@ -1,0 +1,36 @@
+/* the see-through layer the tree animations are drawn on */
+.fx { position: fixed; inset: 0; pointer-events: none; }
+
+/* the tree grows up out of the ground when you arrive */
+main > canvas:first-of-type { animation: sprout 1.8s cubic-bezier(.2, .7, .2, 1); }
+@keyframes sprout { from { clip-path: circle(0% at 50% 100%); filter: brightness(2.5); } to { clip-path: circle(150% at 50% 100%); filter: none; } }
+
+/* the details box */
+.panel { border: 1px solid #9b7bff66; animation: slidein .55s cubic-bezier(.2, .9, .3, 1.2), aura 3s ease-in-out .55s infinite; }
+.panel > * { animation: appear .5s both; }
+.panel > :nth-child(3) { animation-delay: .08s; }
+.panel > h2 { animation-delay: .14s; background: linear-gradient(90deg, #fff, #ffc857, #8ff3ea, #fff); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: appear .5s .14s both, shimmer 5s linear infinite; }
+.panel > :nth-child(n + 5) { animation-delay: .24s; }
+.panel img { animation: zoomin .7s both; }
+.lineage button { animation: popin .4s both; }
+.lineage button:nth-child(2) { animation-delay: .05s; }
+.lineage button:nth-child(3) { animation-delay: .1s; }
+.lineage button:nth-child(4) { animation-delay: .15s; }
+.lineage button:nth-child(5) { animation-delay: .2s; }
+.lineage button:nth-child(6) { animation-delay: .25s; }
+.lineage button:nth-child(7) { animation-delay: .3s; }
+.lineage button:nth-child(n + 8) { animation-delay: .35s; }
+
+@keyframes slidein { from { opacity: 0; transform: translateX(60px) scale(.92); } }
+@keyframes aura { 50% { box-shadow: 0 0 34px #9b7bff77; } }
+@keyframes appear { from { opacity: 0; transform: translateY(14px); } }
+@keyframes shimmer { to { background-position: 300% 0; } }
+@keyframes zoomin { from { opacity: 0; transform: scale(1.3); filter: blur(8px); } }
+@keyframes popin { from { opacity: 0; transform: scale(.4); } }
+
+@media (max-width: 640px) {
+  @keyframes slidein { from { opacity: 0; transform: translateY(80px); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  main > canvas, .panel, .panel * { animation: none !important; }
+}
