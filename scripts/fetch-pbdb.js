@@ -1,4 +1,3 @@
-
 const fs = require("fs");
 
 async function main() {
@@ -52,18 +51,26 @@ async function main() {
               encodeURIComponent(taxon.nam.replace(/\s+/g, "_"))
             : null
     }))
-    .filter(taxon =>
-    taxon.rank === "species" ||
-    data.records.some(child => child.par === "txn:" + taxon.id)
-    );
+    let alive = taxa;
+    while (true) {
+        const ids = new Set(alive.map(t => t.id));
+        const parentIds = new Set(alive.map(t => t.parent));
+        const next = alive.filter(t =>
+            t.parent === null ||
+            (ids.has(t.parent) && (t.rank === "species" || parentIds.has(t.id)))
+        );
+        if (next.length === alive.length) break;
+        alive = next;
+    }
 
     fs.mkdirSync("data", { recursive: true });
 
     fs.writeFileSync(
         "data/taxa.json",
-        JSON.stringify(taxa, null, 4)
+        JSON.stringify(alive, null, 4)
     );
 
+    console.log(`Pruned ${taxa.length - alive.length} dead-end or orphaned taxa`);
     console.log(taxa.length + " taxa saved");
 }
 
