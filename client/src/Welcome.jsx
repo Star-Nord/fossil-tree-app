@@ -3,17 +3,17 @@ import { period } from "./tree.js";
 import "./welcome.css";
 
 const FEATURES = [
-  ["🔭", "Deep zoom", "Start with every dinosaur, then dive in until a single species fills your screen."],
-  ["🛰️", "Instant search", "Type a name and fly straight to its leaf."],
-  ["🧬", "Family lines", "Click any species to trace the groups it belongs to."],
+  ["🔭", "Zoom", "Start with every dinosaur, then dive in until a single species fills your screen."],
+  ["🛰️", "Search", "Enter a name to find where it is in the tree."],
+  ["🧬", "Track relatives", "Every taxon shows it's parents all the way down to the root."],
 ];
 
 const ERAS = [
-  [240, "251.9 – 201.4 million years ago", "The first dinosaurs appear."],
-  [166, "201.4 – 145 million years ago", "Giant long-necked sauropods roam, and early birds take to the air."],
-  [120, "145 – 100.5 million years ago", "Dinosaurs spread into many new shapes, including feathered hunters."],
-  [80, "100.5 – 66 million years ago", "Tyrannosaurus and Triceratops live near the end of this age."],
-  [30, "66 million years ago – today", "An asteroid impact ends the age of giants, but birds carry the family on."],
+  [240, "251.9 – 201.4 million years ago", "The Triassic - The first dinosaurs evolved during this time alongside archosauromorphs and dicynodonts."],
+  [166, "201.4 – 145 million years ago", "The Jurrasic - After the end-triassic mass extinction opened up niches, the dinosaurs diversified."],
+  [120, "145 – 100.5 million years ago", "Early Cretaceous - With the advent of angiosperms began a faunal turnover that faded out holdovers and replaced them with new faces."],
+  [80, "100.5 – 66 million years ago", "Late Cretaceous - Dinosaurs become more specialized and regional right before the asteroid and subsequent volcanism wipes them out."],
+  [30, "66 million years ago – today", "Paleogene - An asteroid impact ended the age of the non-avian dinosaurs. However the avain dinosaurs, birds, live on."],
 ];
 
 // Glowing dots that drift and join up when they are close
@@ -130,7 +130,7 @@ export default function Welcome({ taxa, onEnter }) {
       <section id="about" className="block">
         <div className="about reveal">
           <h2>About us</h2>
-          <p>We are a student team who think fossils deserve better than a long list. Tyrant Tree turns the dinosaur family into a living map you can wander through.</p>
+          <p>Welcome! We are a student team who think fossils are cool, but become cooler when you understand their relationships with one another! Tyrant Tree turns the dinosaur family into a living map you can wander through.</p>
           <p>Built as our Web Apps group project with MongoDB, Express, React and Node.js.</p>
           <button className="cta" onClick={onEnter}>Start exploring →</button>
         </div>
