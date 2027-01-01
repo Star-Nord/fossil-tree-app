@@ -9,11 +9,11 @@ const FEATURES = [
 ];
 
 const ERAS = [
-  [240, "251.9 – 201.4 million years ago", "The Triassic - The first dinosaurs evolved during this time alongside archosauromorphs and dicynodonts."],
-  [166, "201.4 – 145 million years ago", "The Jurrasic - After the end-triassic mass extinction opened up niches, the dinosaurs diversified."],
+  [240, "251.9 – 201.4 million years ago", "The first dinosaurs evolved during this time alongside archosauromorphs and dicynodonts."],
+  [166, "201.4 – 145 million years ago", "After the end-triassic mass extinction opened up niches, the dinosaurs diversified."],
   [120, "145 – 100.5 million years ago", "Early Cretaceous - With the advent of angiosperms began a faunal turnover that faded out holdovers and replaced them with new faces."],
-  [80, "100.5 – 66 million years ago", "Late Cretaceous - Dinosaurs become more specialized and regional right before the asteroid and subsequent volcanism wipes them out."],
-  [30, "66 million years ago – today", "Paleogene - An asteroid impact ended the age of the non-avian dinosaurs. However the avain dinosaurs, birds, live on."],
+  [80, "100.5 – 66 million years ago", "Dinosaurs become more specialized and regional right before the asteroid and subsequent volcanism wipes them out."],
+  [30, "66 million years ago – today", "An asteroid impact ended the age of the non-avian dinosaurs. However the avain dinosaurs, birds, live on."],
 ];
 
 // Glowing dots that drift and join up when they are close
@@ -119,7 +119,7 @@ export default function Welcome({ taxa, onEnter }) {
         <ol className="timeline">
           {ERAS.map(([age, when, body]) => (
             <li key={age} className="reveal" style={{ "--c": period(age).color }}>
-              <h3>{age < 66 ? "After the impact" : period(age).name}</h3>
+              <h3>{age < 66 ? "Cenozoic" : period(age).name}</h3>
               <small>{when}</small>
               <p>{body}</p>
             </li>
